@@ -13,21 +13,11 @@
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <!-- Skip Link for Keyboard Accessibility -->
   <a class="skip-link" href="#main-content">Skip to main content</a>
-
-  <!-- Subtle Engineering Preloader -->
-  <div id="page-loader" class="page-loader" aria-hidden="true">
-    <div class="loader-inner">
-      <div class="loader-monogram">AM</div>
-      <div class="loader-track"><span class="loader-bar"></span></div>
-      <span class="loader-caption">INITIALIZING PORTFOLIO // CIVIL &amp; HYDROPOWER</span>
-    </div>
-  </div>
 
   <!-- Floating Pill Navigation Bar -->
   <header class="navbar" id="navbar">
@@ -80,50 +70,34 @@
       <div class="hero-media" aria-hidden="true">
         <img src="assets/images/hero-hydropower.jpg" alt="" class="hero-bg-img" />
         <div class="hero-scrim"></div>
-        <!-- Animated Engineering Topographic Contour SVG -->
         <svg class="hero-contours" viewBox="0 0 1440 720" preserveAspectRatio="none">
-          <path class="contour-path contour-1" d="M-40 520 C220 430 420 590 720 490 C1020 390 1240 510 1480 410" />
-          <path class="contour-path contour-2" d="M-40 580 C240 490 460 640 760 540 C1040 445 1260 560 1480 470" />
-          <path class="contour-path contour-3" d="M-40 640 C260 555 500 680 800 590 C1080 505 1280 610 1480 530" />
+          <path class="contour-path contour-1" d="M-40 530 C220 445 430 595 730 500 C1030 405 1245 515 1480 425" />
+          <path class="contour-path contour-2" d="M-40 590 C250 505 470 645 770 550 C1050 455 1265 565 1480 480" />
         </svg>
-        <div class="hero-grid-overlay"></div>
       </div>
 
       <div class="container hero-content">
-        <div class="hero-badge reveal">
-          <span class="status-dot" aria-hidden="true"></span>
-          <span>CIVIL ENGINEERING PORTFOLIO // SUSTAINABLE INFRASTRUCTURE</span>
-        </div>
-
+        <p class="hero-kicker reveal">B.E. Civil Engineering Graduate</p>
         <h1 class="hero-title reveal">Abhishek Mandal</h1>
         <p class="hero-subtitle reveal">
-          <span>Civil Engineer</span>
-          <span class="sep" aria-hidden="true">|</span>
-          <span>Hydropower</span>
-          <span class="sep" aria-hidden="true">|</span>
-          <span>GIS &amp; Infrastructure</span>
+          Civil Engineer <span class="sep" aria-hidden="true">|</span> Hydropower <span class="sep" aria-hidden="true">|</span> GIS &amp; Infrastructure
         </p>
-
-        <div class="hero-focus-ticker reveal" aria-live="polite">
-          <span class="ticker-prefix">FOCUS //</span>
-          <span id="hero-typed-role" class="ticker-text">Pumped Storage Hydropower Studies</span>
-        </div>
 
         <p class="hero-intro reveal">
           A Civil Engineering graduate passionate about sustainable infrastructure, hydropower development, geospatial analysis and engineering solutions that contribute to a sustainable future.
         </p>
 
         <div class="hero-cta-group reveal">
-          <a href="#projects" class="btn btn-primary">
+          <a href="#projects" class="btn btn-hero-primary">
             <span>Explore My Projects</span>
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
               <line x1="5" y1="12" x2="19" y2="12" />
               <polyline points="12 5 19 12 12 19" />
             </svg>
           </a>
-          <a href="#contact" class="btn btn-secondary">Contact Me</a>
-          <a href="assets/Abhishek_Mandal_Resume.pdf" download="Abhishek_Mandal_Resume.pdf" class="btn btn-outline-light">
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <a href="#contact" class="btn btn-hero-secondary">Contact Me</a>
+          <a href="assets/Abhishek_Mandal_Resume.pdf" download="Abhishek_Mandal_Resume.pdf" class="btn btn-hero-ghost">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
               <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
               <polyline points="7 10 12 15 17 10" />
               <line x1="12" y1="15" x2="12" y2="3" />
@@ -132,71 +106,69 @@
           </a>
         </div>
 
-        <!-- Verified Engineering Fact Bar (Strictly verified facts only) -->
-        <div class="hero-metrics reveal" aria-label="Verified Engineering Highlights">
-          <div class="metric-item">
-            <span class="metric-value"><span class="counter" data-target="509">509</span> MW</span>
-            <span class="metric-label">Pumped Storage Pre-Feasibility Case Study</span>
+        <!-- Grounded Engineering Fact Ledger (Verified Facts Only) -->
+        <div class="hero-ledger reveal" aria-label="Verified Engineering Highlights">
+          <div class="ledger-item">
+            <span class="ledger-value"><span class="counter" data-target="509">509</span> MW</span>
+            <span class="ledger-label">Pumped Storage Pre-Feasibility Study</span>
           </div>
-          <div class="metric-item">
-            <span class="metric-value">ArcGIS &amp; QGIS</span>
-            <span class="metric-label">Catchment &amp; Elevation-Area-Volume Analysis</span>
+          <div class="ledger-item">
+            <span class="ledger-value">ArcGIS &amp; QGIS</span>
+            <span class="ledger-label">Catchment &amp; Elevation-Area-Volume Analysis</span>
           </div>
-          <div class="metric-item">
-            <span class="metric-value">JICA Criteria</span>
-            <span class="metric-label">B/C Ratio &amp; NPV Financial Assessment</span>
+          <div class="ledger-item">
+            <span class="ledger-value">JICA Guidelines</span>
+            <span class="ledger-label">B/C Ratio &amp; NPV Financial Assessment</span>
           </div>
-          <div class="metric-item">
-            <span class="metric-value"><span class="counter" data-target="4">4</span> Languages</span>
-            <span class="metric-label">English, Nepali, Maithili &amp; Hindi</span>
+          <div class="ledger-item">
+            <span class="ledger-value"><span class="counter" data-target="4">4</span> Languages</span>
+            <span class="ledger-label">English, Nepali, Maithili &amp; Hindi</span>
           </div>
         </div>
       </div>
 
       <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
         <span class="scroll-line"></span>
-        <span class="scroll-text">SCROLL</span>
       </a>
     </section>
 
     <!-- 2. ABOUT ME SECTION -->
-    <section id="about" class="section section-light">
+    <section id="about" class="section section-limestone">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-tag">01 // PROFILE OVERVIEW</span>
-          <h2 class="section-title">About Me</h2>
-          <p class="section-lead">Bridging geospatial data, hydrological fundamentals, and field engineering for resilient civil infrastructure.</p>
+          <span class="section-eyebrow">Profile</span>
+          <h2 class="section-title">About <em>Abhishek</em></h2>
         </div>
 
         <div class="about-grid">
           <div class="about-portrait-wrap reveal">
-            <div class="portrait-frame">
+            <figure class="portrait-frame">
               <img
                 src="assets/images/abhishek-mandal.jpg"
                 alt="Abhishek Mandal, Civil Engineering graduate"
                 class="portrait-img"
               />
-              <div class="portrait-meta">
-                <span class="mono-tag">GRADUATE // B.E. CIVIL</span>
-                <span class="portrait-note">Hydropower &amp; GIS Focus</span>
-              </div>
-            </div>
+              <figcaption class="portrait-caption">
+                <strong>Abhishek Mandal</strong>
+                <span>B.E. Civil Engineering</span>
+              </figcaption>
+            </figure>
           </div>
 
           <div class="about-body reveal">
-            <p class="about-paragraph">
-              I am <strong>Abhishek Mandal</strong>, a recent Civil Engineering graduate driven by the challenge of planning and implementing infrastructure that balances technical rigor with long-term environmental sustainability.
+            <p class="about-lead-paragraph">
+              Recent Civil Engineering graduate with a strong foundation in <strong>sustainable infrastructure</strong>, <strong>hydropower development</strong>, and <strong>project implementation</strong>.
             </p>
             <p class="about-paragraph">
-              My academic training and practical fieldwork span <strong>sustainable infrastructure</strong>, <strong>hydropower development</strong>, <strong>project implementation</strong>, <strong>GIS analysis</strong>, <strong>hydrological studies</strong>, <strong>engineering surveying</strong>, and <strong>technical report preparation</strong>.
+              Through academic coursework and field exposure, I have built practical experience in <strong>GIS analysis</strong>, <strong>hydrological studies</strong>, <strong>engineering surveying</strong>, and <strong>technical report preparation</strong>.
             </p>
             <p class="about-paragraph">
-              I am familiar with industry tools including <strong>ArcGIS</strong>, <strong>QGIS</strong>, and <strong>AutoCAD</strong>, alongside hydrological modelling workflows, infrastructure feasibility analysis, and field survey data processing for bridges, roads, and terrain mapping.
+              I work comfortably with <strong>ArcGIS</strong>, <strong>QGIS</strong>, and <strong>AutoCAD</strong> alongside hydrological modelling, infrastructure feasibility analysis, and field survey data processing for bridges, roads, and terrain mapping.
             </p>
 
-            <div class="about-domains">
-              <h3 class="subsection-label">Core Focus Areas</h3>
-              <ul class="domain-chips">
+            <div class="about-focus-block">
+              <h3 class="subsection-label">Core Engineering Interests</h3>
+              <ul class="focus-list">
                 <li>Sustainable Infrastructure</li>
                 <li>Hydropower Development</li>
                 <li>Project Implementation</li>
@@ -207,21 +179,16 @@
               </ul>
             </div>
 
-            <!-- Languages Strip -->
-            <div class="languages-card" id="languages">
-              <div class="languages-header">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                  <circle cx="12" cy="12" r="10" />
-                  <line x1="2" y1="12" x2="22" y2="12" />
-                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
-                </svg>
-                <h3>Languages Spoken</h3>
-              </div>
-              <div class="language-pills">
-                <span class="lang-pill">English</span>
-                <span class="lang-pill">Nepali</span>
-                <span class="lang-pill">Maithili</span>
-                <span class="lang-pill">Hindi</span>
+            <div class="languages-strip" id="languages">
+              <span class="languages-label">Languages</span>
+              <div class="language-items">
+                <span>English</span>
+                <span class="dot" aria-hidden="true">&middot;</span>
+                <span>Nepali</span>
+                <span class="dot" aria-hidden="true">&middot;</span>
+                <span>Maithili</span>
+                <span class="dot" aria-hidden="true">&middot;</span>
+                <span>Hindi</span>
               </div>
             </div>
           </div>
@@ -230,71 +197,70 @@
     </section>
 
     <!-- 3. FEATURED PROJECT CASE STUDY -->
-    <section id="projects" class="section section-navy">
+    <section id="projects" class="section section-slate">
       <div class="container">
         <div class="section-header section-header-dark reveal">
-          <span class="section-tag">02 // FEATURED FINAL-YEAR PROJECT</span>
-          <h2 class="section-title">A Case Study of Pumped Storage Hydropower Project: Syarpu Lake and Bheri River</h2>
+          <span class="section-eyebrow">Final-Year Engineering Case Study</span>
+          <h2 class="section-title">A Case Study of Pumped Storage Hydropower Project: <em>Syarpu Lake and Bheri River</em></h2>
           <p class="section-lead">
-            Final-year Civil Engineering pre-feasibility study evaluating a 509 MW pumped storage hydropower scheme through hydrological modeling, GIS terrain analysis, preliminary design assistance, and JICA-aligned financial assessment.
+            Pre-feasibility investigation of a 509 MW pumped storage hydropower scheme combining GIS catchment modeling, reservoir Elevation-Area-Volume analysis, preliminary civil component design assistance, and JICA-aligned economic evaluation.
           </p>
         </div>
 
-        <!-- Project Summary Cards -->
-        <div class="project-kpi-grid reveal">
-          <article class="kpi-card">
-            <span class="kpi-label">PROJECT TYPE</span>
-            <strong class="kpi-value">509 MW PSHP</strong>
-            <p class="kpi-desc">Pre-feasibility study of a pumped storage hydropower project utilizing Syarpu Lake and Bheri River.</p>
-          </article>
-          <article class="kpi-card">
-            <span class="kpi-label">GEOSPATIAL &amp; HYDROLOGY</span>
-            <strong class="kpi-value">ArcGIS &amp; QGIS</strong>
-            <p class="kpi-desc">Catchment delineation, reservoir storage analysis, and Elevation-Area-Volume (E-A-V) analysis.</p>
-          </article>
-          <article class="kpi-card">
-            <span class="kpi-label">ENGINEERING SUPPORT</span>
-            <strong class="kpi-value">Component Design</strong>
-            <p class="kpi-desc">Preliminary design assistance for key civil and hydraulic hydropower components.</p>
-          </article>
-          <article class="kpi-card">
-            <span class="kpi-label">ECONOMIC EVALUATION</span>
-            <strong class="kpi-value">JICA Guidelines</strong>
-            <p class="kpi-desc">Cost estimation and financial analysis covering Benefit-Cost Ratio (B/C Ratio) and Net Present Value (NPV).</p>
-          </article>
+        <!-- Architectural Specification Strip -->
+        <div class="spec-strip reveal">
+          <div class="spec-cell">
+            <span class="spec-key">Installed Capacity</span>
+            <strong class="spec-val">509 MW</strong>
+            <span class="spec-sub">Pre-Feasibility Study</span>
+          </div>
+          <div class="spec-cell">
+            <span class="spec-key">Spatial &amp; Hydro Analysis</span>
+            <strong class="spec-val">ArcGIS &amp; QGIS</strong>
+            <span class="spec-sub">Catchment &amp; E-A-V Study</span>
+          </div>
+          <div class="spec-cell">
+            <span class="spec-key">Civil Engineering</span>
+            <strong class="spec-val">Preliminary Design</strong>
+            <span class="spec-sub">Hydropower Components</span>
+          </div>
+          <div class="spec-cell">
+            <span class="spec-key">Financial Appraisal</span>
+            <strong class="spec-val">B/C Ratio &amp; NPV</strong>
+            <span class="spec-sub">JICA Guidelines</span>
+          </div>
         </div>
 
-        <!-- Interactive Case Study Visual Inspector (5 Placeholders) -->
         <div class="case-study-layout reveal">
           <div class="case-study-details">
             <div class="details-card">
-              <h3>Technical Scope &amp; Contributions</h3>
+              <h3>Scope of Work &amp; Methodology</h3>
               <ul class="technical-list">
                 <li>
-                  <span class="check-icon" aria-hidden="true">✓</span>
-                  <span><strong>Pre-Feasibility Study (509 MW):</strong> Contributed to the multidisciplinary assessment of a 509 MW pumped storage hydropower configuration linking Syarpu Lake and the Bheri River.</span>
+                  <span class="bullet-mark" aria-hidden="true"></span>
+                  <span><strong>Pre-Feasibility Study (509 MW):</strong> Evaluated technical and economic aspects of a 509 MW pumped storage hydropower system between Syarpu Lake and the Bheri River.</span>
                 </li>
                 <li>
-                  <span class="check-icon" aria-hidden="true">✓</span>
-                  <span><strong>Hydrological &amp; GIS Analysis:</strong> Performed spatial analysis and catchment delineation workflows using ArcGIS and QGIS.</span>
+                  <span class="bullet-mark" aria-hidden="true"></span>
+                  <span><strong>Hydrological &amp; GIS Analysis:</strong> Performed catchment delineation and geospatial terrain modeling using ArcGIS and QGIS.</span>
                 </li>
                 <li>
-                  <span class="check-icon" aria-hidden="true">✓</span>
-                  <span><strong>Reservoir Storage &amp; E-A-V Analysis:</strong> Analyzed reservoir storage characteristics and Elevation-Area-Volume relationships from terrain data.</span>
+                  <span class="bullet-mark" aria-hidden="true"></span>
+                  <span><strong>Reservoir Storage &amp; E-A-V Analysis:</strong> Conducted reservoir storage assessment and derived Elevation-Area-Volume relationships.</span>
                 </li>
                 <li>
-                  <span class="check-icon" aria-hidden="true">✓</span>
-                  <span><strong>Preliminary Design Assistance:</strong> Assisted in sizing and preliminary layout considerations for core hydropower components.</span>
+                  <span class="bullet-mark" aria-hidden="true"></span>
+                  <span><strong>Preliminary Design Assistance:</strong> Assisted in sizing and preliminary layout preparation for core hydropower components.</span>
                 </li>
                 <li>
-                  <span class="check-icon" aria-hidden="true">✓</span>
-                  <span><strong>Cost Estimation &amp; Financial Analysis:</strong> Prepared project cost estimates and evaluated economic viability via Benefit-Cost Ratio (B/C Ratio) and Net Present Value (NPV) following JICA guidelines.</span>
+                  <span class="bullet-mark" aria-hidden="true"></span>
+                  <span><strong>Cost Estimation &amp; Financial Analysis:</strong> Prepared project cost estimates and carried out Benefit-Cost Ratio (B/C Ratio) and Net Present Value (NPV) assessments following JICA guidelines.</span>
                 </li>
               </ul>
 
-              <div class="placeholder-notice" role="note">
-                <strong>Note on Project Visuals:</strong> All figures in the interactive viewer are structured placeholders ready to be swapped with actual project maps, drawings, and site photographs in <code>assets/images/</code>. No synthetic project outputs or conclusions are fabricated.
-              </div>
+              <p class="placeholder-notice" role="note">
+                <strong>Visual Placeholders:</strong> The five figures in the viewer represent project deliverables ready to be replaced with verified maps, drawings, or photographs in <code>assets/images/</code>. No synthetic numbers or unverified conclusions are presented.
+              </p>
             </div>
           </div>
 
@@ -316,10 +282,10 @@
               />
               <div class="viewer-stage-bar">
                 <div>
-                  <span class="viewer-tag" id="viewer-tag">PLACEHOLDER 01 / 05</span>
+                  <span class="viewer-tag" id="viewer-tag">Figure 01 of 05 — Placeholder</span>
                   <h4 id="viewer-title">Hydropower Plant — Preliminary Component Layout</h4>
                 </div>
-                <button type="button" class="btn btn-sm btn-outline-light" id="open-lightbox-btn" aria-label="Enlarge selected project visual">
+                <button type="button" class="btn btn-sm btn-stage-inspect" id="open-lightbox-btn" aria-label="Enlarge selected project visual">
                   <span>Inspect</span>
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                     <polyline points="15 3 21 3 21 9" />
@@ -331,7 +297,6 @@
               </div>
             </div>
 
-            <!-- Thumbnail Strip for Quick Overview of All 5 Placeholders -->
             <div class="viewer-thumbs" aria-label="All 5 Project Visual Placeholders">
               <button type="button" class="thumb-btn active" data-visual="plant" aria-label="View Hydropower Plant placeholder">
                 <img src="assets/images/placeholder-hydropower-plant.svg" alt="" />
@@ -359,33 +324,121 @@
       </div>
     </section>
 
-    <!-- 4. TECHNICAL EXPERIENCE AND FIELD EXPOSURE -->
-    <section id="experience" class="section section-light">
+    <!-- 4. TECHNICAL SKILLS SECTION -->
+    <section id="skills" class="section section-white">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-tag">03 // FIELD &amp; PRACTICAL EXPOSURE</span>
-          <h2 class="section-title">Technical Experience &amp; Field Exposure</h2>
-          <p class="section-lead">Hands-on surveying, stream flow measurement, and technical engineering documentation applied across civil infrastructure studies.</p>
+          <span class="section-eyebrow">Capabilities</span>
+          <h2 class="section-title">Technical <em>Skills</em></h2>
+          <p class="section-lead">Engineering software, field data workflows, analytical methods, and technical communication tools.</p>
+        </div>
+
+        <div class="skill-filters reveal" role="group" aria-label="Filter technical skills by category">
+          <button type="button" class="filter-btn active" data-filter="all">All Skills</button>
+          <button type="button" class="filter-btn" data-filter="hydro-gis">Hydrology &amp; GIS</button>
+          <button type="button" class="filter-btn" data-filter="cad-survey">CAD &amp; Surveying</button>
+          <button type="button" class="filter-btn" data-filter="analysis-docs">Estimation, Code &amp; Docs</button>
+        </div>
+
+        <div class="skills-grid" id="skills-grid">
+          <article class="skill-card reveal" data-category="hydro-gis">
+            <span class="skill-cat">Hydrology Modeling</span>
+            <h3>HEC-HMS</h3>
+            <p>Basic Hydrological Modeling for watershed runoff and basin response studies.</p>
+          </article>
+
+          <article class="skill-card reveal" data-category="hydro-gis">
+            <span class="skill-cat">Geospatial Analysis</span>
+            <h3>QGIS / ArcGIS</h3>
+            <p>Basic GIS Mapping and Spatial Analysis including catchment delineation and terrain layers.</p>
+          </article>
+
+          <article class="skill-card reveal" data-category="cad-survey">
+            <span class="skill-cat">CAD Drafting</span>
+            <h3>AutoCAD</h3>
+            <p>2D Drafting and Drawing for civil engineering layouts, plans, and sections.</p>
+          </article>
+
+          <article class="skill-card reveal" data-category="cad-survey">
+            <span class="skill-cat">Surveying Software</span>
+            <h3>SW/DTM Survey Data Processing</h3>
+            <p>Processing raw field survey coordinates for digital terrain modeling and profiling.</p>
+          </article>
+
+          <article class="skill-card reveal" data-category="cad-survey">
+            <span class="skill-cat">Topography</span>
+            <h3>Terrain and Contour Data Handling</h3>
+            <p>Managing elevation datasets, contour generation, and topographic map interpretation.</p>
+          </article>
+
+          <article class="skill-card reveal" data-category="analysis-docs">
+            <span class="skill-cat">Project Economics</span>
+            <h3>Quantity Estimation and Cost Estimation</h3>
+            <p>Take-offs, material quantification, and cost estimation for civil and hydropower works.</p>
+          </article>
+
+          <article class="skill-card reveal" data-category="cad-survey">
+            <span class="skill-cat">Site Coordination</span>
+            <h3>Drawing Interpretation and Site Coordination</h3>
+            <p>Reading engineering construction drawings and aligning field execution details.</p>
+          </article>
+
+          <article class="skill-card reveal" data-category="analysis-docs">
+            <span class="skill-cat">Productivity Suite</span>
+            <h3>MS Word, Excel and PowerPoint</h3>
+            <p>Spreadsheet engineering calculations, data tabulation, technical documentation, and presentations.</p>
+          </article>
+
+          <article class="skill-card reveal" data-category="analysis-docs">
+            <span class="skill-cat">Computation</span>
+            <h3>C Programming</h3>
+            <p>Structured programming fundamentals for engineering computation and problem-solving.</p>
+          </article>
+
+          <article class="skill-card reveal" data-category="hydro-gis">
+            <span class="skill-cat">Water Resources</span>
+            <h3>Basic Hydrology Concepts</h3>
+            <p>Rainfall-runoff relationships, watershed behavior, stream flow, and water balance fundamentals.</p>
+          </article>
+
+          <article class="skill-card reveal" data-category="analysis-docs">
+            <span class="skill-cat">Engineering Writing</span>
+            <h3>Technical Report Preparation</h3>
+            <p>Structuring engineering case studies, survey logs, feasibility findings, and formal reports.</p>
+          </article>
+
+          <article class="skill-card reveal" data-category="analysis-docs">
+            <span class="skill-cat">Professional Skills</span>
+            <h3>Teamwork &amp; Communication</h3>
+            <p>Coordinating multidisciplinary engineering project teams, student initiatives, and technical presentations.</p>
+          </article>
+
+          <article class="skill-card reveal" data-category="analysis-docs">
+            <span class="skill-cat">Analytical Thinking</span>
+            <h3>Problem Solving</h3>
+            <p>Applying engineering judgment to field survey computations, hydrological assessment, and site challenges.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. TECHNICAL EXPERIENCE AND FIELD EXPOSURE -->
+    <section id="experience" class="section section-limestone">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Field Exposure</span>
+          <h2 class="section-title">Technical Experience &amp; <em>Fieldwork</em></h2>
+          <p class="section-lead">Practical engineering surveying, stream flow measurement, and technical documentation across academic and field projects.</p>
         </div>
 
         <div class="experience-grid">
-          <!-- Card 1: Surveying & Fieldwork -->
           <article class="exp-card reveal">
             <div class="exp-media">
               <img src="assets/images/field-surveying.jpg" alt="Civil engineering total station surveying overlooking bridge site and road alignment" loading="lazy" />
-              <span class="exp-badge">FIELDWORK // SURVEYING</span>
             </div>
             <div class="exp-content">
-              <div class="exp-title-row">
-                <span class="icon-box" aria-hidden="true">
-                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <circle cx="12" cy="8" r="4" />
-                    <path d="M12 12v9" />
-                    <path d="M7 21l5-9 5 9" />
-                  </svg>
-                </span>
-                <h3>Surveying and Engineering Fieldwork</h3>
-              </div>
+              <span class="exp-kicker">Field Surveying</span>
+              <h3>Surveying and Engineering Fieldwork</h3>
               <ul class="exp-list">
                 <li>Topographic surveys</li>
                 <li>Bridge site surveys</li>
@@ -397,21 +450,13 @@
             </div>
           </article>
 
-          <!-- Card 2: Hydrological Analysis -->
           <article class="exp-card reveal">
             <div class="exp-media">
               <img src="assets/images/hydro-infrastructure.jpg" alt="Concrete river spillway and clear mountain stream hydrological site" loading="lazy" />
-              <span class="exp-badge">WATER RESOURCES // HYDROLOGY</span>
             </div>
             <div class="exp-content">
-              <div class="exp-title-row">
-                <span class="icon-box" aria-hidden="true">
-                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z" />
-                  </svg>
-                </span>
-                <h3>Hydrological Analysis</h3>
-              </div>
+              <span class="exp-kicker">Water Resources</span>
+              <h3>Hydrological Analysis</h3>
               <ul class="exp-list">
                 <li>Stream flow analysis</li>
                 <li>Current meter method</li>
@@ -420,24 +465,13 @@
             </div>
           </article>
 
-          <!-- Card 3: Engineering Documentation -->
           <article class="exp-card reveal">
             <div class="exp-media">
               <img src="assets/images/engineering-documentation.svg" alt="Architectural CAD cross-section drawing and technical engineering report graphic" loading="lazy" />
-              <span class="exp-badge">DOCUMENTATION // CAD &amp; TERRAIN</span>
             </div>
             <div class="exp-content">
-              <div class="exp-title-row">
-                <span class="icon-box" aria-hidden="true">
-                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
-                    <polyline points="14 2 14 8 20 8" />
-                    <line x1="8" y1="13" x2="16" y2="13" />
-                    <line x1="8" y1="17" x2="13" y2="17" />
-                  </svg>
-                </span>
-                <h3>Engineering Documentation</h3>
-              </div>
+              <span class="exp-kicker">CAD &amp; Documentation</span>
+              <h3>Engineering Documentation</h3>
               <ul class="exp-list">
                 <li>Technical report preparation</li>
                 <li>Drawing interpretation</li>
@@ -449,204 +483,49 @@
       </div>
     </section>
 
-    <!-- 5. TECHNICAL SKILLS SECTION -->
-    <section id="skills" class="section section-concrete">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="section-tag">04 // CAPABILITIES &amp; TOOLKIT</span>
-          <h2 class="section-title">Technical Skills</h2>
-          <p class="section-lead">Software workflows, survey processing, hydrological concepts, and engineering documentation tools.</p>
-        </div>
-
-        <!-- Interactive Category Filters -->
-        <div class="skill-filters reveal" role="group" aria-label="Filter technical skills by category">
-          <button type="button" class="filter-btn active" data-filter="all">All Skills</button>
-          <button type="button" class="filter-btn" data-filter="hydro-gis">Hydrology &amp; GIS</button>
-          <button type="button" class="filter-btn" data-filter="cad-survey">CAD &amp; Surveying</button>
-          <button type="button" class="filter-btn" data-filter="analysis-docs">Estimation, Code &amp; Docs</button>
-        </div>
-
-        <div class="skills-grid" id="skills-grid">
-          <article class="skill-card reveal" data-category="hydro-gis">
-            <div class="skill-top">
-              <span class="skill-cat">HYDROLOGY MODELING</span>
-              <span class="skill-badge">Foundational</span>
-            </div>
-            <h3>HEC-HMS</h3>
-            <p>Basic Hydrological Modeling for watershed runoff and basin response studies.</p>
-            <div class="skill-segments" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
-          </article>
-
-          <article class="skill-card reveal" data-category="hydro-gis">
-            <div class="skill-top">
-              <span class="skill-cat">GEOSPATIAL ANALYSIS</span>
-              <span class="skill-badge">Applied</span>
-            </div>
-            <h3>QGIS / ArcGIS</h3>
-            <p>Basic GIS Mapping and Spatial Analysis including catchment delineation and terrain layers.</p>
-            <div class="skill-segments" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
-          </article>
-
-          <article class="skill-card reveal" data-category="cad-survey">
-            <div class="skill-top">
-              <span class="skill-cat">CAD DRAFTING</span>
-              <span class="skill-badge">2D Drafting</span>
-            </div>
-            <h3>AutoCAD</h3>
-            <p>2D Drafting and Drawing for civil engineering layouts, plans, and sections.</p>
-            <div class="skill-segments" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
-          </article>
-
-          <article class="skill-card reveal" data-category="cad-survey">
-            <div class="skill-top">
-              <span class="skill-cat">SURVEYING SOFTWARE</span>
-              <span class="skill-badge">Field Data</span>
-            </div>
-            <h3>SW/DTM Survey Data Processing</h3>
-            <p>Processing raw field survey coordinates for digital terrain modeling and profiling.</p>
-            <div class="skill-segments" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
-          </article>
-
-          <article class="skill-card reveal" data-category="cad-survey">
-            <div class="skill-top">
-              <span class="skill-cat">TOPOGRAPHY</span>
-              <span class="skill-badge">Spatial Data</span>
-            </div>
-            <h3>Terrain and Contour Data Handling</h3>
-            <p>Managing elevation datasets, contour generation, and topographic map interpretation.</p>
-            <div class="skill-segments" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
-          </article>
-
-          <article class="skill-card reveal" data-category="analysis-docs">
-            <div class="skill-top">
-              <span class="skill-cat">PROJECT ECONOMICS</span>
-              <span class="skill-badge">Costing</span>
-            </div>
-            <h3>Quantity Estimation and Cost Estimation</h3>
-            <p>Take-offs, material quantification, and cost estimation for civil and hydropower works.</p>
-            <div class="skill-segments" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
-          </article>
-
-          <article class="skill-card reveal" data-category="cad-survey">
-            <div class="skill-top">
-              <span class="skill-cat">SITE COORDINATION</span>
-              <span class="skill-badge">Construction</span>
-            </div>
-            <h3>Drawing Interpretation and Site Coordination</h3>
-            <p>Reading engineering construction drawings and aligning field execution details.</p>
-            <div class="skill-segments" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
-          </article>
-
-          <article class="skill-card reveal" data-category="analysis-docs">
-            <div class="skill-top">
-              <span class="skill-cat">PRODUCTIVITY SUITE</span>
-              <span class="skill-badge">Reporting</span>
-            </div>
-            <h3>MS Word, Excel and PowerPoint</h3>
-            <p>Spreadsheet engineering calculations, data tabulation, technical documentation, and presentations.</p>
-            <div class="skill-segments" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
-          </article>
-
-          <article class="skill-card reveal" data-category="analysis-docs">
-            <div class="skill-top">
-              <span class="skill-cat">COMPUTATION</span>
-              <span class="skill-badge">Programming</span>
-            </div>
-            <h3>C Programming</h3>
-            <p>Structured programming fundamentals for engineering computation and problem-solving.</p>
-            <div class="skill-segments" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
-          </article>
-
-          <article class="skill-card reveal" data-category="hydro-gis">
-            <div class="skill-top">
-              <span class="skill-cat">WATER RESOURCES</span>
-              <span class="skill-badge">Core Concepts</span>
-            </div>
-            <h3>Basic Hydrology Concepts</h3>
-            <p>Rainfall-runoff relationships, watershed behavior, stream flow, and water balance fundamentals.</p>
-            <div class="skill-segments" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
-          </article>
-
-          <article class="skill-card reveal" data-category="analysis-docs">
-            <div class="skill-top">
-              <span class="skill-cat">ENGINEERING WRITING</span>
-              <span class="skill-badge">Documentation</span>
-            </div>
-            <h3>Technical Report Preparation</h3>
-            <p>Structuring engineering case studies, survey logs, feasibility findings, and formal reports.</p>
-            <div class="skill-segments" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
-          </article>
-
-          <article class="skill-card reveal" data-category="analysis-docs">
-            <div class="skill-top">
-              <span class="skill-cat">PROFESSIONAL SKILLS</span>
-              <span class="skill-badge">Collaboration</span>
-            </div>
-            <h3>Teamwork &amp; Communication</h3>
-            <p>Coordinating multidisciplinary engineering project teams, student initiatives, and technical presentations.</p>
-            <div class="skill-segments" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
-          </article>
-
-          <article class="skill-card reveal" data-category="analysis-docs">
-            <div class="skill-top">
-              <span class="skill-cat">ANALYTICAL THINKING</span>
-              <span class="skill-badge">Engineering</span>
-            </div>
-            <h3>Problem Solving</h3>
-            <p>Applying engineering judgment to field survey computations, hydrological assessment, and site challenges.</p>
-            <div class="skill-segments" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
-          </article>
-        </div>
-      </div>
-    </section>
-
     <!-- 6. EDUCATION TIMELINE -->
-    <section id="education" class="section section-light">
+    <section id="education" class="section section-white">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-tag">05 // ACADEMIC BACKGROUND</span>
+          <span class="section-eyebrow">Academic Background</span>
           <h2 class="section-title">Education</h2>
-          <p class="section-lead">Academic progression in Civil Engineering and foundational sciences.</p>
         </div>
 
-        <div class="timeline">
-          <article class="timeline-item reveal">
-            <div class="timeline-marker" aria-hidden="true"></div>
-            <div class="timeline-card">
-              <span class="timeline-period">2078–2083</span>
+        <div class="timeline-ledger">
+          <article class="edu-row reveal">
+            <div class="edu-period">2078–2083</div>
+            <div class="edu-degree">
               <h3>Bachelor of Civil Engineering</h3>
-              <p class="timeline-institution">Advanced College of Engineering and Management</p>
             </div>
+            <div class="edu-institution">Advanced College of Engineering and Management</div>
           </article>
 
-          <article class="timeline-item reveal">
-            <div class="timeline-marker" aria-hidden="true"></div>
-            <div class="timeline-card">
-              <span class="timeline-period">2075–2077</span>
+          <article class="edu-row reveal">
+            <div class="edu-period">2075–2077</div>
+            <div class="edu-degree">
               <h3>High School</h3>
-              <p class="timeline-institution">Triton International College</p>
             </div>
+            <div class="edu-institution">Triton International College</div>
           </article>
 
-          <article class="timeline-item reveal">
-            <div class="timeline-marker" aria-hidden="true"></div>
-            <div class="timeline-card">
-              <span class="timeline-period">SECONDARY EDUCATION</span>
+          <article class="edu-row reveal">
+            <div class="edu-period">Secondary</div>
+            <div class="edu-degree">
               <h3>SEE</h3>
-              <p class="timeline-institution">Mother Teresa Public School</p>
             </div>
+            <div class="edu-institution">Mother Teresa Public School</div>
           </article>
         </div>
       </div>
     </section>
 
     <!-- 7. RESEARCH INTERESTS -->
-    <section id="research" class="section section-navy">
+    <section id="research" class="section section-slate">
       <div class="container">
         <div class="section-header section-header-dark reveal">
-          <span class="section-tag">06 // FUTURE DIRECTION</span>
-          <h2 class="section-title">Research &amp; Professional Interests</h2>
-          <p class="section-lead">Core domains shaping my engineering curiosity and career focus.</p>
+          <span class="section-eyebrow">Research Focus</span>
+          <h2 class="section-title">Research &amp; Professional <em>Interests</em></h2>
+          <p class="section-lead">Core domains shaping my engineering curiosity and long-term professional direction.</p>
         </div>
 
         <div class="research-grid">
@@ -690,24 +569,16 @@
     </section>
 
     <!-- 8. LEADERSHIP & ACTIVITIES -->
-    <section id="leadership" class="section section-concrete">
+    <section id="leadership" class="section section-limestone">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-tag">07 // LEADERSHIP &amp; COMMUNITY</span>
-          <h2 class="section-title">Leadership &amp; Activities</h2>
-          <p class="section-lead">Active involvement in civil engineering student societies, technical event management, and hands-on workshops.</p>
+          <span class="section-eyebrow">Community &amp; Initiatives</span>
+          <h2 class="section-title">Leadership &amp; <em>Activities</em></h2>
+          <p class="section-lead">Active engagement in student engineering chapters, event coordination, and hands-on technical workshops.</p>
         </div>
 
         <div class="leadership-grid">
           <article class="lead-card reveal">
-            <div class="lead-icon" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
-                <circle cx="9" cy="7" r="4" />
-                <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
-                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
-              </svg>
-            </div>
             <h3>Student Organizations</h3>
             <ul class="lead-list">
               <li>Civil Engineering Students Society (CESS)</li>
@@ -716,11 +587,6 @@
           </article>
 
           <article class="lead-card reveal">
-            <div class="lead-icon" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
-              </svg>
-            </div>
             <h3>Event Coordination</h3>
             <ul class="lead-list">
               <li>Coordinated the successful execution of the event &ldquo;Aarambha&rdquo;.</li>
@@ -730,12 +596,6 @@
           </article>
 
           <article class="lead-card reveal">
-            <div class="lead-icon" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
-                <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
-              </svg>
-            </div>
             <h3>Training and Workshops</h3>
             <ul class="lead-list">
               <li>GIS Training Programs</li>
@@ -747,10 +607,10 @@
     </section>
 
     <!-- 9. CONTACT SECTION -->
-    <section id="contact" class="section section-light">
+    <section id="contact" class="section section-white">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-tag">08 // GET IN TOUCH</span>
+          <span class="section-eyebrow">Get in Touch</span>
           <h2 class="section-title">Contact</h2>
           <p class="section-lead">Open to civil engineering opportunities, hydropower &amp; GIS roles, and infrastructure project collaborations.</p>
         </div>
@@ -763,7 +623,7 @@
             <div class="contact-methods">
               <div class="contact-row">
                 <span class="contact-icon" aria-hidden="true">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                     <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
                   </svg>
                 </span>
@@ -776,7 +636,7 @@
 
               <div class="contact-row">
                 <span class="contact-icon" aria-hidden="true">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                     <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
                     <polyline points="22,6 12,13 2,6" />
                   </svg>
@@ -800,12 +660,11 @@
               <a href="assets/Abhishek_Mandal_Resume.pdf" download="Abhishek_Mandal_Resume.pdf" class="btn btn-outline-dark">Download Resume</a>
             </div>
 
-            <!-- Configurable Social Media Placeholders (No invented profiles) -->
             <div class="social-placeholders">
               <span class="social-title">Social Links (Configurable Placeholders)</span>
               <div class="social-icons">
                 <button type="button" class="social-btn" data-social="LinkedIn" aria-label="LinkedIn profile placeholder (configure URL)">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                     <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
                     <rect x="2" y="9" width="4" height="12" />
                     <circle cx="4" cy="4" r="2" />
@@ -813,13 +672,13 @@
                   <span>LinkedIn</span>
                 </button>
                 <button type="button" class="social-btn" data-social="GitHub" aria-label="GitHub profile placeholder (configure URL)">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                     <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
                   </svg>
                   <span>GitHub</span>
                 </button>
                 <button type="button" class="social-btn" data-social="Research Profile" aria-label="Academic or Research profile placeholder (configure URL)">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                     <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
                     <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
                   </svg>
@@ -867,12 +726,12 @@
       <nav class="footer-links" aria-label="Footer Navigation">
         <a href="#about">About</a>
         <a href="#projects">Projects</a>
-        <a href="#experience">Experience</a>
         <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
         <a href="#education">Education</a>
         <a href="#contact">Contact</a>
       </nav>
-      <p class="footer-copy">&copy; <span id="current-year">2026</span> Abhishek Mandal. Built with HTML5, CSS3 &amp; Vanilla JavaScript.</p>
+      <p class="footer-copy">&copy; <span id="current-year">2026</span> Abhishek Mandal</p>
     </div>
   </footer>
 
@@ -903,4 +762,3 @@
   <script src="script.js"></script>
 </body>
 </html>
-
