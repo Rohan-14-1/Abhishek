@@ -6,23 +6,13 @@
 document.addEventListener('DOMContentLoaded', () => {
   const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* 1. Preloader Dismissal */
-  const loader = document.getElementById('page-loader');
-  const hideLoader = () => {
-    if (loader && !loader.classList.contains('is-hidden')) {
-      loader.classList.add('is-hidden');
-    }
-  };
-  window.addEventListener('load', () => setTimeout(hideLoader, 240));
-  setTimeout(hideLoader, 1200);
-
-  /* 2. Dynamic Footer Year */
+  /* 1. Dynamic Footer Year */
   const yearEl = document.getElementById('current-year');
   if (yearEl) {
     yearEl.textContent = String(new Date().getFullYear());
   }
 
-  /* 3. Toast Notification Helper */
+  /* 2. Toast Notification Helper */
   const toastEl = document.getElementById('toast');
   let toastTimer = null;
   function showToast(message) {
@@ -35,7 +25,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }, 3400);
   }
 
-  /* 4. Sticky Navbar & Back-to-Top Visibility */
+  /* 3. Sticky Navbar & Back-to-Top Visibility */
   const navbar = document.getElementById('navbar');
   const backToTopBtn = document.getElementById('back-to-top');
 
@@ -57,7 +47,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  /* 5. Mobile Navigation Toggle */
+  /* 4. Mobile Navigation Toggle */
   const menuToggle = document.getElementById('menu-toggle');
   const mobileNav = document.getElementById('mobile-nav');
   const mobileLinks = document.querySelectorAll('.mobile-link');
@@ -87,7 +77,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  /* 6. Active Navbar Section Indicator */
+  /* 5. Active Navbar Section Indicator */
   const sections = document.querySelectorAll('main section[id]');
   const allNavLinks = document.querySelectorAll('.nav-link, .mobile-link');
 
@@ -109,7 +99,7 @@ document.addEventListener('DOMContentLoaded', () => {
     sections.forEach((sec) => navObserver.observe(sec));
   }
 
-  /* 7. Scroll Reveal Animations */
+  /* 6. Scroll Reveal Animations */
   const revealEls = document.querySelectorAll('.reveal');
   if ('IntersectionObserver' in window && !prefersReducedMotion) {
     const revealObserver = new IntersectionObserver(
@@ -121,14 +111,14 @@ document.addEventListener('DOMContentLoaded', () => {
           }
         });
       },
-      { threshold: 0.12, rootMargin: '0px 0px -30px 0px' }
+      { threshold: 0.12, rootMargin: '0px 0px -24px 0px' }
     );
     revealEls.forEach((el) => revealObserver.observe(el));
   } else {
     revealEls.forEach((el) => el.classList.add('is-visible'));
   }
 
-  /* 8. Verified Numerical Counters (509 MW, 4 Languages) */
+  /* 7. Verified Numerical Counters (509 MW, 4 Languages) */
   const counterEls = document.querySelectorAll('.counter[data-target]');
   function animateCounter(el) {
     const target = Number(el.dataset.target);
@@ -137,7 +127,7 @@ document.addEventListener('DOMContentLoaded', () => {
       el.textContent = String(target);
       return;
     }
-    const duration = 1100;
+    const duration = 1000;
     const start = performance.now();
     function frame(now) {
       const progress = Math.min((now - start) / duration, 1);
@@ -167,56 +157,36 @@ document.addEventListener('DOMContentLoaded', () => {
     counterEls.forEach((el) => counterObserver.observe(el));
   }
 
-  /* 9. Subtle Hero Focus Ticker */
-  const tickerEl = document.getElementById('hero-typed-role');
-  const engineeringFocuses = [
-    'Pumped Storage Hydropower Studies',
-    'ArcGIS & QGIS Catchment Analysis',
-    'Topographic & Bridge Site Surveying',
-    'Sustainable Civil Infrastructure'
-  ];
-  if (tickerEl && !prefersReducedMotion) {
-    let focusIndex = 0;
-    setInterval(() => {
-      focusIndex = (focusIndex + 1) % engineeringFocuses.length;
-      tickerEl.style.opacity = '0';
-      setTimeout(() => {
-        tickerEl.textContent = engineeringFocuses[focusIndex];
-        tickerEl.style.opacity = '1';
-      }, 220);
-    }, 3400);
-  }
-
-  /* 10. Featured Case Study Visual Switcher & Lightbox */
+  /* 8. Featured Case Study Visual Switcher & Lightbox */
   const projectVisuals = {
     plant: {
       src: 'assets/images/placeholder-hydropower-plant.svg',
       alt: 'Visual placeholder for 509 MW pumped storage hydropower plant layout',
-      tag: 'PLACEHOLDER 01 / 05',
+      tag: 'Figure 01 of 05 — Placeholder',
       title: 'Hydropower Plant — Preliminary Component Layout'
     },
     reservoir: {
       src: 'assets/images/placeholder-reservoir-river.svg',
       alt: 'Visual placeholder for Syarpu Lake upper reservoir and Bheri River lower basin',
-      tag: 'PLACEHOLDER 02 / 05',
+      tag: 'Figure 02 of 05 — Placeholder',
       title: 'Reservoir & River — Syarpu Lake and Bheri River System'
     },
     gis: {
       src: 'assets/images/placeholder-gis-mapping.svg',
       alt: 'Visual placeholder for ArcGIS and QGIS catchment delineation mapping',
-      tag: 'PLACEHOLDER 03 / 05',
+      tag: 'Figure 03 of 05 — Placeholder',
       title: 'GIS Mapping — ArcGIS & QGIS Spatial Layers'
     },
     topo: {
       src: 'assets/images/placeholder-topographic-map.svg',
       alt: 'Visual placeholder for project topographic contour map',
-      tag: 'PLACEHOLDER 04 / 05',
+      tag: 'Figure 04 of 05 — Placeholder',
       title: 'Topographic Map — Terrain Contours & Site Survey'
     },
     elevation: {
       src: 'assets/images/placeholder-elevation-terrain.svg',
       alt: 'Visual placeholder for Elevation-Area-Volume and terrain analysis plots',
-      tag: 'PLACEHOLDER 05 / 05',
+      tag: 'Figure 05 of 05 — Placeholder',
       title: 'Elevation / Terrain Analysis — E-A-V & Profile Study'
     }
   };
@@ -298,7 +268,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
 
-  /* 11. Technical Skills Filter */
+  /* 9. Technical Skills Filter */
   const filterBtns = document.querySelectorAll('.filter-btn');
   const skillCards = document.querySelectorAll('.skill-card');
 
@@ -317,7 +287,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  /* 12. Copy Phone & Email Buttons */
+  /* 10. Copy Phone & Email Buttons */
   const copyButtons = document.querySelectorAll('.copy-btn[data-copy]');
   copyButtons.forEach((btn) => {
     btn.addEventListener('click', async () => {
@@ -337,7 +307,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  /* 13. Social Placeholder Buttons (Transparent & Never Dead) */
+  /* 11. Social Placeholder Buttons (Transparent & Never Dead) */
   const socialBtns = document.querySelectorAll('.social-btn[data-social]');
   const socialHint = document.getElementById('social-hint');
   socialBtns.forEach((btn) => {
@@ -351,7 +321,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  /* 14. Contact Form Validation & Functional Mailto Composition */
+  /* 12. Contact Form Validation & Functional Mailto Composition */
   const contactForm = document.getElementById('contact-form');
   const formFeedback = document.getElementById('form-feedback');
 
@@ -390,4 +360,3 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 });
-
