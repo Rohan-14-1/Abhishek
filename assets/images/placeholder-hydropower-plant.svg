@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-labelledby="plantTitle plantDesc">
+  <title id="plantTitle">Hydropower Plant Visual Placeholder</title>
+  <desc id="plantDesc">Schematic engineering placeholder for the 509 MW pumped storage hydropower plant visual.</desc>
+  <defs>
+    <pattern id="bpGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E3A5F" stroke-width="0.8"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="540" fill="#0B192C"/>
+  <rect width="960" height="540" fill="url(#bpGrid)"/>
+  <!-- Border frame -->
+  <rect x="20" y="20" width="920" height="500" fill="none" stroke="#334155" stroke-width="1.5"/>
+  <!-- Schematic hillside + powerhouse + penstock -->
+  <path d="M60 150 L260 150 L540 360 L880 360" fill="none" stroke="#64748B" stroke-width="2.5" stroke-dasharray="8 6"/>
+  <!-- Upper intake block -->
+  <rect x="130" y="120" width="110" height="44" fill="#1E3A5F" stroke="#10B981" stroke-width="2"/>
+  <text x="185" y="147" text-anchor="middle" font-family="monospace" font-size="12" fill="#E2E8F0">UPPER INTAKE</text>
+  <!-- Penstock conduit -->
+  <line x1="240" y1="150" x2="540" y2="345" stroke="#38BDF8" stroke-width="10" stroke-opacity="0.7"/>
+  <line x1="240" y1="150" x2="540" y2="345" stroke="#E2E8F0" stroke-width="2" stroke-dasharray="10 6"/>
+  <!-- Powerhouse / Pump-Turbine block -->
+  <rect x="540" y="315" width="170" height="90" rx="4" fill="#1E293B" stroke="#10B981" stroke-width="2.5"/>
+  <circle cx="625" cy="360" r="24" fill="none" stroke="#10B981" stroke-width="2"/>
+  <path d="M613 360 H637 M625 348 V372" stroke="#10B981" stroke-width="2"/>
+  <text x="625" y="428" text-anchor="middle" font-family="monospace" font-size="12" fill="#94A3B8">POWERHOUSE &amp; REVERSIBLE UNIT</text>
+  <!-- Tailrace -->
+  <rect x="710" y="355" width="150" height="32" fill="#0284C7" fill-opacity="0.35" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="785" y="375" text-anchor="middle" font-family="monospace" font-size="11" fill="#BAE6FD">TAILRACE / BHERI</text>
+  <!-- Title / Placeholder badge -->
+  <rect x="44" y="44" width="350" height="34" rx="4" fill="#10B981" fill-opacity="0.16" stroke="#10B981" stroke-width="1"/>
+  <text x="58" y="66" font-family="monospace" font-size="13" font-weight="700" fill="#34D399">PLACEHOLDER // HYDROPOWER PLANT</text>
+  <text x="480" y="476" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="#F8FAFC">Visual Placeholder: Hydropower Plant Layout &amp; Component Schematic</text>
+  <text x="480" y="500" text-anchor="middle" font-family="monospace" font-size="12" fill="#94A3B8">Replace assets/images/placeholder-hydropower-plant.svg with actual project figure</text>
+</svg>
+
