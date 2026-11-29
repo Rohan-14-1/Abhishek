@@ -1614,6 +1614,49 @@ button {
   font-size: 0.82rem;
 }
 
+.footer-bottom {
+  margin-top: 26px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.footer-credit {
+  margin: 0;
+  font-size: 0.84rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.credit-link {
+  color: var(--paper);
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.credit-link:hover {
+  color: #86EFAC;
+}
+
+.credit-linkedin {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--slate-400);
+  margin-left: 2px;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.credit-linkedin:hover {
+  color: #86EFAC;
+  transform: translateY(-1px);
+}
+
 .back-to-top {
   position: fixed;
   right: 24px;
