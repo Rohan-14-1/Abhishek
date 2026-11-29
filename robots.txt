@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://rohan-14-1.github.io/Abhishek/sitemap.xml
+Sitemap: https://mandalabhishek.com.np/sitemap.xml
